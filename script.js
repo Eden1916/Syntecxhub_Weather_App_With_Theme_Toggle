@@ -17,7 +17,8 @@ toggleBtn.addEventListener("click", () => {
 });
 
 
-const apiKey = "049aa9f84e8ca037eface2610e934a00";
+const apiKey = "YOUR_API_KEY_HERE";
+
 
 document.getElementById("submit").addEventListener("click", async () => {
   const input = document.getElementById("input").value.trim();

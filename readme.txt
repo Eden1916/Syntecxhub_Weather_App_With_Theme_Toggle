@@ -34,6 +34,16 @@ The app includes a **Light / Dark theme toggle** for better user experience.
 
 ---
 
+## 🔐 API Key Setup
+
+This project uses the OpenWeatherMap API.
+
+To run this project:
+1. Create a free API key from https://openweathermap.org/
+2. Replace `YOUR_API_KEY_HERE` in `script.js` with your own key
+
+---
+
 ## 🔧 How It Works
 
 1. User enters a city name
